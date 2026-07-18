@@ -1,0 +1,35 @@
+# Core Framework
+streamlit>=1.31.0
+
+# LLM
+google-generativeai>=0.8.0
+
+# Speech Processing
+openai-whisper>=20231117
+gTTS>=2.5.0
+
+# Resume Parsing
+PyMuPDF>=1.24.0
+
+# NLP
+spacy>=3.7.0
+sentence-transformers>=2.7.0
+nltk>=3.8.0
+language-tool-python>=2.8.0
+
+# Visualization
+plotly>=5.22.0
+
+# Report Generation
+reportlab>=4.2.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Utilities
+numpy>=1.26.0
+torch>=2.0.0
+
+# Note: After installing, run these commands:
+# python -m spacy download en_core_web_sm
+# python -c "import nltk; nltk.download('punkt'); nltk.download('punkt_tab')"
